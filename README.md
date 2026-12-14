@@ -1,5 +1,6 @@
 <h1 align="center">Robinson Gutierrez</h1>
-<h3 align="center">Senior Odoo Developer · Jefe de Proyectos ERP en SERCLOUDS</h3>
+<h3 align="center">Senior Odoo Developer · Jefe de Proyectos ERP — SERCLOUDS</h3>
+<h3 align="center">Supply Chain Systems Analyst — Grupo Silver X</h3>
 <p align="center">Desarrollo e implementación Odoo para minería · Logística y compras mineras · IA aplicada · Lima, Perú</p>
 
 <p align="center">
