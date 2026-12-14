@@ -1,6 +1,6 @@
 <h1 align="center">Robinson Gutierrez</h1>
 <h3 align="center">Senior Odoo Developer · Jefe de Proyectos ERP en SERCLOUDS</h3>
-<p align="center">Implementación y desarrollo Odoo para el sector minero · IA aplicada a operaciones · Lima, Perú</p>
+<p align="center">Desarrollo e implementación Odoo para minería · Logística y compras mineras · IA aplicada · Lima, Perú</p>
 
 <p align="center">
   <a href="https://company.serclouds.com/"><img src="https://img.shields.io/badge/SERCLOUDS-Odoo%20Silver%20Partner-714B67?style=flat-square&logo=odoo&logoColor=white" alt="SERCLOUDS" /></a>
@@ -25,6 +25,17 @@ Trabajo con **IA integrada en el día a día del desarrollo y la operación**: a
 - **IA aplicada** — servidores MCP sobre Odoo, agentes autónomos con supervisión humana, LLMs locales (Ollama) y desarrollo asistido con Claude Code.
 - **Integraciones e IoT** — APIs REST, sincronización de dispositivos con Odoo, automatización de flujos y despliegues en Linux.
 - **Gestión de proyectos** — planificación, coordinación con áreas usuarias, capacitación y soporte post-implementación por niveles.
+
+## Logística y compras mineras
+
+Más de 3 años en el área de logística y compras de operación minera (Grupo Silver X), en paralelo al desarrollo. Conozco el proceso desde adentro y lo llevo al ERP.
+
+- **Abastecimiento** — gestión de requerimientos, cotizaciones, cuadros comparativos, evaluación de proveedores y emisión de órdenes de compra.
+- **Flujo de compra completo** — desde la requisición y aprobación hasta la consolidación de facturas, cuadro de pagos y coordinación con Finanzas y Tesorería.
+- **Transporte y distribución** — cotización y programación de transporte mina–Lima, carga pesada, retorno de equipos y consolidación en almacén Lima.
+- **Inventario y almacén** — codificación y clasificación de productos, reglas de reposición automática y valorización de inventario.
+- **Cumplimiento** — seguimiento de controles SUCAMEC y de envíos de materiales controlados.
+- **Mejora de procesos** — identificación de cuellos de botella y automatización del flujo logístico en Odoo con indicadores y trazabilidad.
 
 ## Proyectos destacados
 
@@ -103,6 +114,7 @@ Trabajo con **IA integrada en el día a día del desarrollo y la operación**: a
 
 **Herramientas**  
 <p align="left">
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel" />
   <img src="https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white" alt="PyCharm" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square" alt="VS Code" />
   <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
