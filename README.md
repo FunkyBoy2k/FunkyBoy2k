@@ -28,7 +28,10 @@ Trabajo con **IA integrada en el día a día del desarrollo y la operación**: a
 
 ## Logística y compras mineras
 
-Más de 3 años en el área de logística y compras de operación minera (Grupo Silver X), en paralelo al desarrollo. Conozco el proceso desde adentro y lo llevo al ERP.
+**Supply Chain Systems Analyst** · Grupo Silver X (operación minera)  
+*Analista de Procesos Logísticos y Automatización*
+
+Más de 3 años conectando la operación logística con los sistemas: gestiono compras, transporte y almacén, y a la vez desarrollo las herramientas del área: módulo de compras en Odoo, reportes y automatizaciones en Python e indicadores del flujo logístico.
 
 - **Abastecimiento** — gestión de requerimientos, cotizaciones, cuadros comparativos, evaluación de proveedores y emisión de órdenes de compra.
 - **Flujo de compra completo** — desde la requisición y aprobación hasta la consolidación de facturas, cuadro de pagos y coordinación con Finanzas y Tesorería.
@@ -124,6 +127,12 @@ Más de 3 años en el área de logística y compras de operación minera (Grupo 
   <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square" alt="Illustrator" />
   <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square" alt="Photoshop" />
 </p>
+
+## Formación
+
+- **Especialización en Operaciones y Logística**
+- **Ingeniería de Sistemas** — Universidad Peruana de Ciencias Aplicadas (UPC) · 2021–2024
+- **Técnico en Software y Sistemas** — Instituto SISE · 2017–2020
 
 ## Actividad
 
