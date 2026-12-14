@@ -22,8 +22,7 @@ Profesional con **dos especialidades que se complementan**: desarrollo e impleme
 
 - **105+ módulos** Odoo propios en producción (suite SilverX).
 - **+5 años** desarrollando sobre Odoo, desde la v14 hasta la v19.
-- **3,161 productos** clasificados y **104 cuentas de inventario** PCGE para valorización AVCO.
-- **338 centros de costo** estructurados (OPEX/CAPEX) en Odoo 19 para Compañía Minera CRC.
+- **Soporte en 4 niveles** con triaje automático por IA y aprobación humana antes de producción.
 - **Flujo de compras de 5 fases y 13 pasos** modelado y automatizado en Odoo.
 
 ## Desarrollo y ERP
@@ -53,7 +52,7 @@ Más de 3 años conectando la operación logística con los sistemas: gestiono c
 | Proyecto | Descripción | Tecnología |
 |---|---|---|
 | **SilverX ERP** | Suite propia de más de 105 módulos Odoo para minería y logística en Perú: flujo de compras en 5 fases, inventario AVCO, plan contable PCGE, jerarquía de centros de costo. En producción sobre Odoo.sh Enterprise. | Odoo 18/19 · Python · PostgreSQL · Odoo.sh |
-| **Compañía Minera CRC** | Implementación logística en Odoo 19: jerarquía CECO de 338 cuentas (OPEX/CAPEX), valorización de inventario y módulo `ceco_hierarchy`. | Odoo 19 · Python |
+| **Compañía Minera CRC** | Asesoría de implementación logística en Odoo 19: estructura de costos analítica, valorización de inventario y desarrollo de módulos propios. | Odoo 19 · Python |
 | **Odoo MCP Server** | Acceso conversacional a Odoo para cada área de la empresa (logística, contabilidad, operaciones, RR. HH.) con autenticación OAuth por usuario y trazabilidad completa. | MCP · Python · OAuth |
 | **Hermes Agent** | Agente de soporte que clasifica tickets SilverX en cuatro niveles, analiza la incidencia y deriva el desarrollo a Claude Code, con aprobación humana obligatoria antes de staging y producción. | LLM local · Ollama · Claude Code · Raspberry Pi |
 | **SilverX IoT** | Integración de sensores con Odoo mediante el módulo `silverx_iot`: captura en tiempo real, API Flask, servicios 24/7 y acceso remoto seguro. | Arduino · Flask · PostgreSQL · Odoo |
