@@ -16,7 +16,7 @@ A professional with **two complementary specialties**: ERP development and imple
 
 - 🧩 **Development & ERP:** Senior developer and project lead at SERCLOUDS, an Odoo Silver Partner. I lead end-to-end implementations: process discovery, module architecture, development, migration and go-live.
 - 🚚 **Logistics & supply chain:** Procurement, transportation and warehouse management in mining operations, along with the tools the team relies on.
-- 🤖 **Applied AI:** Agents, MCP servers and local models built into daily work and running in production.
+- 🤖 **AI & models:** Coding agents, MCP servers, autonomous agents, local LLMs and computer vision, built into daily work and running in production.
 
 ### 📈 By the numbers
 
@@ -29,7 +29,7 @@ A professional with **two complementary specialties**: ERP development and imple
 
 - 🐍 **Odoo development** — ORM, custom modules, views, QWeb reports, automations and version migrations. Continuous experience from Odoo 14 to Odoo 19 across Community, Enterprise and Odoo.sh.
 - ⛏️ **Mining ERP implementation** — procurement and approval workflows, perpetual AVCO inventory valuation, Peruvian chart of accounts (PCGE), cost centers and analytic plans.
-- 🤖 **Applied AI** — MCP servers on top of Odoo, autonomous agents with human oversight, local LLMs (Ollama) and AI-assisted development with Claude Code.
+- 🤖 **AI-powered ERP** — MCP servers on top of Odoo, AI-driven support triage and AI-assisted development across the full module lifecycle.
 - 🔌 **Integrations & IoT** — REST APIs, device-to-Odoo synchronization, workflow automation and Linux deployments.
 - 📋 **Project management** — planning, stakeholder coordination, user training and tiered post-go-live support.
 
@@ -46,6 +46,15 @@ A professional with **two complementary specialties**: ERP development and imple
 - 🏭 **Inventory & warehousing** — product coding and classification, automatic replenishment rules and inventory valuation.
 - 🛡️ **Compliance** — SUCAMEC regulatory controls and tracking of controlled-material shipments.
 - 📊 **Process improvement** — identifying bottlenecks and automating the logistics flow in Odoo with KPIs and full traceability.
+
+## 🤖 AI & Models
+
+- 🧠 **AI coding agents** — Claude Code and OpenAI Codex as daily development partners: module development, refactoring, version migrations and code review, connected directly to Odoo.sh.
+- 🔗 **Model Context Protocol (MCP)** — MCP servers that expose Odoo to Claude, ChatGPT and Cursor, with per-user OAuth and department-level permissions.
+- 🖥️ **Local LLMs** — self-hosted models (Gemma via Ollama, Open WebUI) running on my own hardware for private, offline analysis.
+- 🕹️ **Autonomous agents** — Hermes: multi-tier ticket triage, agent-to-agent handoff to Claude Code, approval loop over WhatsApp and an Obsidian knowledge base as long-term context.
+- 👁️ **Computer vision** — OpenCV and YOLO on live RTSP camera streams, with detections triggering IoT automations.
+- ⚡ **AI workflow automation** — n8n and Azure Logic Apps pipelines that connect LLMs to business systems.
 
 ## 🚀 Featured projects
 
@@ -89,12 +98,17 @@ A professional with **two complementary specialties**: ERP development and imple
   <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
 </p>
 
-**🤖 AI & automation**  
+**🤖 AI, models & automation**  
 <p align="left">
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square" alt="ChatGPT" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemma" />
+  <img src="https://img.shields.io/badge/Open%20WebUI-000000?style=flat-square" alt="Open WebUI" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" />
   <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Azure%20Logic%20Apps-0078D4?style=flat-square" alt="Azure Logic Apps" />
