@@ -128,12 +128,6 @@ Más de 3 años conectando la operación logística con los sistemas: gestiono c
   <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square" alt="Photoshop" />
 </p>
 
-## Formación
-
-- **Especialización en Operaciones y Logística**
-- **Ingeniería de Sistemas** — Universidad Peruana de Ciencias Aplicadas (UPC) · 2021–2024
-- **Técnico en Software y Sistemas** — Instituto SISE · 2017–2020
-
 ## Actividad
 
 <p align="center">
