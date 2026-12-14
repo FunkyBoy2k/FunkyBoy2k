@@ -1,7 +1,7 @@
 <h1 align="center">Robinson Gutierrez</h1>
-<h3 align="center">Senior Odoo Developer · Techno-Functional Consultant · Jefe de Proyectos ERP — SERCLOUDS</h3>
-<h3 align="center">Supply Chain Systems Analyst — Grupo Silver X</h3>
-<p align="center"><b>+5 años con Odoo (v14 → v19)</b> · <b>+4 años en supply chain minero</b> · IA aplicada · Lima, Perú</p>
+<h3 align="center">Senior Odoo Developer · Techno-Functional Consultant · ERP Project Lead — SERCLOUDS</h3>
+<h3 align="center">Supply Chain Systems Analyst — Silver X Group</h3>
+<p align="center">⚙️ <b>5+ years with Odoo (v14 → v19)</b> · ⛏️ <b>4+ years in mining supply chain</b> · 🤖 Applied AI · 📍 Lima, Peru</p>
 
 <p align="center">
   <a href="https://company.serclouds.com/"><img src="https://img.shields.io/badge/SERCLOUDS-Odoo%20Silver%20Partner-714B67?style=flat-square&logo=odoo&logoColor=white" alt="SERCLOUDS" /></a>
@@ -10,56 +10,56 @@
 
 ---
 
-## Perfil
+## 👨‍💻 About me
 
-Profesional con **dos especialidades que se complementan**: desarrollo e implementación de ERP, y supply chain en el sector minero. No diseño el sistema desde afuera: también opero el proceso que el sistema tiene que resolver.
+A professional with **two complementary specialties**: ERP development and implementation, and supply chain in the mining industry. I don't design systems from the outside: I also run the processes those systems are built to solve.
 
-- **Desarrollo y ERP:** desarrollador senior y jefe de proyectos en SERCLOUDS, Odoo Silver Partner. Lidero implementaciones de principio a fin: levantamiento de procesos, arquitectura de módulos, desarrollo, migración y puesta en producción.
-- **Logística y supply chain:** gestión de abastecimiento, transporte y almacén en operación minera, y a la vez de las herramientas que usa el área.
-- **IA aplicada:** agentes, servidores MCP y modelos locales integrados en el trabajo diario y en producción.
+- 🧩 **Development & ERP:** Senior developer and project lead at SERCLOUDS, an Odoo Silver Partner. I lead end-to-end implementations: process discovery, module architecture, development, migration and go-live.
+- 🚚 **Logistics & supply chain:** Procurement, transportation and warehouse management in mining operations, along with the tools the team relies on.
+- 🤖 **Applied AI:** Agents, MCP servers and local models built into daily work and running in production.
 
-### En cifras
+### 📈 By the numbers
 
-- **105+ módulos** Odoo propios en producción (suite SilverX).
-- **+5 años** desarrollando sobre Odoo, desde la v14 hasta la v19.
-- **Soporte en 4 niveles** con triaje automático por IA y aprobación humana antes de producción.
-- **Ciclo de abastecimiento de 5 fases y 13 pasos** modelado y automatizado en Odoo.
+- 📦 **105+ custom Odoo modules** in production (SilverX suite).
+- 🗓️ **5+ years** building on Odoo, from v14 to v19.
+- 🎯 **4-tier support model** with AI-driven ticket triage and mandatory human approval before production.
+- 🔄 **5-phase, 13-step procurement cycle** modeled and automated in Odoo.
 
-## Desarrollo y ERP
+## 🛠️ Development & ERP
 
-- **Desarrollo Odoo** — ORM, módulos a medida, vistas, reportes QWeb, automatizaciones y migraciones entre versiones. Experiencia continua desde Odoo 14 hasta Odoo 19, en Community, Enterprise y Odoo.sh.
-- **Implementación ERP minera** — abastecimiento y flujos de aprobación, inventario con valorización AVCO perpetua, plan contable PCGE, centros de costo (CECO) y planes analíticos.
-- **IA aplicada** — servidores MCP sobre Odoo, agentes autónomos con supervisión humana, LLMs locales (Ollama) y desarrollo asistido con Claude Code.
-- **Integraciones e IoT** — APIs REST, sincronización de dispositivos con Odoo, automatización de flujos y despliegues en Linux.
-- **Gestión de proyectos** — planificación, coordinación con áreas usuarias, capacitación y soporte post-implementación por niveles.
+- 🐍 **Odoo development** — ORM, custom modules, views, QWeb reports, automations and version migrations. Continuous experience from Odoo 14 to Odoo 19 across Community, Enterprise and Odoo.sh.
+- ⛏️ **Mining ERP implementation** — procurement and approval workflows, perpetual AVCO inventory valuation, Peruvian chart of accounts (PCGE), cost centers and analytic plans.
+- 🤖 **Applied AI** — MCP servers on top of Odoo, autonomous agents with human oversight, local LLMs (Ollama) and AI-assisted development with Claude Code.
+- 🔌 **Integrations & IoT** — REST APIs, device-to-Odoo synchronization, workflow automation and Linux deployments.
+- 📋 **Project management** — planning, stakeholder coordination, user training and tiered post-go-live support.
 
-## Logística y supply chain minero
+## 🚚 Mining Logistics & Supply Chain
 
-**Supply Chain Systems Analyst** · Grupo Silver X (operación minera)  
-*Analista de Procesos Logísticos y Automatización*
+**Supply Chain Systems Analyst** · Silver X Group (mining operations)  
+*Logistics Process & Automation Analyst*
 
-Más de 4 años conectando la operación logística con los sistemas: gestiono abastecimiento, transporte y almacén, y a la vez desarrollo las herramientas del área: módulo de abastecimiento en Odoo, reportes y automatizaciones en Python e indicadores del flujo logístico.
+4+ years bridging logistics operations and systems: I manage procurement, transportation and warehousing while building the team's tools — the procurement module in Odoo, Python reports and automations, and supply chain KPIs.
 
-- **Abastecimiento** — gestión de requerimientos, cotizaciones, cuadros comparativos, evaluación de proveedores y emisión de órdenes de compra.
-- **Flujo de compra completo** — desde la requisición y aprobación hasta la consolidación de facturas, cuadro de pagos y coordinación con Finanzas y Tesorería.
-- **Transporte y distribución** — cotización y programación de transporte mina–Lima, carga pesada, retorno de equipos y consolidación en almacén Lima.
-- **Inventario y almacén** — codificación y clasificación de productos, reglas de reposición automática y valorización de inventario.
-- **Cumplimiento** — seguimiento de controles SUCAMEC y de envíos de materiales controlados.
-- **Mejora de procesos** — identificación de cuellos de botella y automatización del flujo logístico en Odoo con indicadores y trazabilidad.
+- 🛒 **Procurement** — requisition management, RFQs, bid comparisons, supplier evaluation and purchase order issuance.
+- 🔁 **End-to-end purchasing cycle** — from requisition and approval to invoice consolidation, payment scheduling and coordination with Finance and Treasury.
+- 🚛 **Transportation & distribution** — quoting and scheduling mine-to-Lima freight, heavy-load logistics, equipment returns and consolidation at the Lima warehouse.
+- 🏭 **Inventory & warehousing** — product coding and classification, automatic replenishment rules and inventory valuation.
+- 🛡️ **Compliance** — SUCAMEC regulatory controls and tracking of controlled-material shipments.
+- 📊 **Process improvement** — identifying bottlenecks and automating the logistics flow in Odoo with KPIs and full traceability.
 
-## Proyectos destacados
+## 🚀 Featured projects
 
-| Proyecto | Descripción | Tecnología |
+| Project | Description | Tech |
 |---|---|---|
-| **SilverX ERP** | Suite propia de más de 105 módulos Odoo para minería y logística en Perú: ciclo de abastecimiento en 5 fases, inventario AVCO, plan contable PCGE, jerarquía de centros de costo. En producción sobre Odoo.sh Enterprise. | Odoo 18/19 · Python · PostgreSQL · Odoo.sh |
-| **Compañía Minera CRC** | Asesoría de implementación logística en Odoo 19: estructura de costos analítica, valorización de inventario y desarrollo de módulos propios. | Odoo 19 · Python |
-| **Odoo MCP Server** | Acceso conversacional a Odoo para cada área de la empresa (logística, contabilidad, operaciones, RR. HH.) con autenticación OAuth por usuario y trazabilidad completa. | MCP · Python · OAuth |
-| **Hermes Agent** | Agente de soporte que clasifica tickets SilverX en cuatro niveles, analiza la incidencia y deriva el desarrollo a Claude Code, con aprobación humana obligatoria antes de staging y producción. | LLM local · Ollama · Claude Code · Raspberry Pi |
-| **SilverX IoT** | Integración de sensores con Odoo mediante el módulo `silverx_iot`: captura en tiempo real, API Flask, servicios 24/7 y acceso remoto seguro. | Arduino · Flask · PostgreSQL · Odoo |
+| ⛏️ **SilverX ERP** | Proprietary suite of 105+ Odoo modules for mining and logistics in Peru: 5-phase procurement cycle, AVCO inventory, PCGE accounting, cost center hierarchy. Running in production on Odoo.sh Enterprise. | Odoo 18/19 · Python · PostgreSQL · Odoo.sh |
+| 🏔️ **Compañía Minera CRC** | Logistics implementation consulting on Odoo 19: analytic cost structure, inventory valuation and custom module development. | Odoo 19 · Python |
+| 💬 **Odoo MCP Server** | Conversational access to Odoo for every department (logistics, accounting, operations, HR) with per-user OAuth authentication and full audit trail. | MCP · Python · OAuth |
+| 🤖 **Hermes Agent** | Support agent that triages SilverX tickets into four tiers, analyzes each issue and hands development off to Claude Code, with mandatory human approval before staging and production. | Local LLM · Ollama · Claude Code · Raspberry Pi |
+| 📡 **SilverX IoT** | Sensor integration with Odoo through the `silverx_iot` module: real-time data capture, Flask API, 24/7 services and secure remote access. | Arduino · Flask · PostgreSQL · Odoo |
 
-## Stack
+## 🧰 Tech stack
 
-**ERP y backend**  
+**🖥️ ERP & backend**  
 <p align="left">
   <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo" />
   <img src="https://img.shields.io/badge/Odoo.sh-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo.sh" />
@@ -71,7 +71,7 @@ Más de 4 años conectando la operación logística con los sistemas: gestiono a
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
-**Frontend**  
+**🎨 Frontend**  
 <p align="left">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
@@ -80,7 +80,7 @@ Más de 4 años conectando la operación logística con los sistemas: gestiono a
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
 
-**Bases de datos**  
+**🗄️ Databases**  
 <p align="left">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/PL%2FpgSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
@@ -89,7 +89,7 @@ Más de 4 años conectando la operación logística con los sistemas: gestiono a
   <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle" />
 </p>
 
-**IA y automatización**  
+**🤖 AI & automation**  
 <p align="left">
   <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
@@ -100,7 +100,7 @@ Más de 4 años conectando la operación logística con los sistemas: gestiono a
   <img src="https://img.shields.io/badge/Azure%20Logic%20Apps-0078D4?style=flat-square" alt="Azure Logic Apps" />
 </p>
 
-**Infraestructura y DevOps**  
+**☁️ Infrastructure & DevOps**  
 <p align="left">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -114,14 +114,14 @@ Más de 4 años conectando la operación logística con los sistemas: gestiono a
   <img src="https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pihole&logoColor=white" alt="Pi-hole" />
 </p>
 
-**IoT y hardware**  
+**📡 IoT & hardware**  
 <p align="left">
   <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
   <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
 </p>
 
-**Herramientas**  
+**🧪 Tools**  
 <p align="left">
   <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel" />
   <img src="https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white" alt="PyCharm" />
@@ -131,10 +131,10 @@ Más de 4 años conectando la operación logística con los sistemas: gestiono a
   <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" />
 </p>
 
-## Actividad
+## 📊 Activity
 
 <p align="center">
-  <img src="https://github.com/FunkyBoy2k/FunkyBoy2k/blob/main/github-metrics.svg" alt="Métricas de GitHub" />
+  <img src="https://github.com/FunkyBoy2k/FunkyBoy2k/blob/main/github-metrics.svg" alt="GitHub metrics" />
 </p>
 
-<p align="center"><sub>La mayor parte de mi trabajo está en repositorios privados de clientes. Las métricas incluyen contribuciones privadas.</sub></p>
+<p align="center"><sub>🔒 Most of my work lives in private client repositories. These metrics include private contributions.</sub></p>
