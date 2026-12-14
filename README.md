@@ -1,24 +1,32 @@
 <h1 align="center">Robinson Gutierrez</h1>
-<h3 align="center">Senior Odoo Developer · Jefe de Proyectos ERP — SERCLOUDS</h3>
+<h3 align="center">Senior Odoo Developer · Techno-Functional Consultant · Jefe de Proyectos ERP — SERCLOUDS</h3>
 <h3 align="center">Supply Chain Systems Analyst — Grupo Silver X</h3>
-<p align="center">Desarrollo e implementación Odoo para minería · Logística y compras mineras · IA aplicada · Lima, Perú</p>
+<p align="center"><b>+5 años con Odoo (v14 → v19)</b> · <b>+3 años en logística y compras mineras</b> · IA aplicada · Lima, Perú</p>
 
 <p align="center">
   <a href="https://company.serclouds.com/"><img src="https://img.shields.io/badge/SERCLOUDS-Odoo%20Silver%20Partner-714B67?style=flat-square&logo=odoo&logoColor=white" alt="SERCLOUDS" /></a>
-  <a href="mailto:robinson.gs@outlook.com"><img src="https://img.shields.io/badge/robinson.gs%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+  <a href="mailto:robinson.gs@outlook.com"><img src="https://img.shields.io/badge/robinson.gs%40outlook.com-0078D4?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
 ## Perfil
 
-Desarrollador senior y jefe de proyectos en **SERCLOUDS**, Odoo Silver Partner. Lidero implementaciones ERP de principio a fin para empresas mineras, comerciales y de servicios: levantamiento de procesos, arquitectura de módulos, desarrollo, migración y puesta en producción.
+Profesional con **dos especialidades que se complementan**: desarrollo e implementación de ERP, y logística y compras en el sector minero. No diseño el sistema desde afuera: también opero el proceso que el sistema tiene que resolver.
 
-Combino el desarrollo con experiencia directa en **logística y compras mineras**, lo que me permite diseñar soluciones a partir de cómo opera realmente una mina: requerimientos, aprobaciones, órdenes de compra, valorización de inventario y control de costos.
+- **Desarrollo y ERP:** desarrollador senior y jefe de proyectos en SERCLOUDS, Odoo Silver Partner. Lidero implementaciones de principio a fin: levantamiento de procesos, arquitectura de módulos, desarrollo, migración y puesta en producción.
+- **Logística y supply chain:** responsable de compras, transporte y almacén en operación minera, y a la vez de las herramientas que usa el área.
+- **IA aplicada:** agentes, servidores MCP y modelos locales integrados en el trabajo diario y en producción.
 
-Trabajo con **IA integrada en el día a día del desarrollo y la operación**: agentes, servidores MCP y modelos locales en producción, no como experimento.
+### En cifras
 
-## Especialidades
+- **105+ módulos** Odoo propios en producción (suite SilverX).
+- **+5 años** desarrollando sobre Odoo, desde la v14 hasta la v19.
+- **3,161 productos** clasificados y **104 cuentas de inventario** PCGE para valorización AVCO.
+- **338 centros de costo** estructurados (OPEX/CAPEX) en Odoo 19 para Compañía Minera CRC.
+- **Flujo de compras de 5 fases y 13 pasos** modelado y automatizado en Odoo.
+
+## Desarrollo y ERP
 
 - **Desarrollo Odoo** — ORM, módulos a medida, vistas, reportes QWeb, automatizaciones y migraciones entre versiones. Experiencia continua desde Odoo 14 hasta Odoo 19, en Community, Enterprise y Odoo.sh.
 - **Implementación ERP minera** — compras y aprobaciones, inventario con valorización AVCO perpetua, plan contable PCGE, centros de costo (CECO) y planes analíticos.
@@ -26,7 +34,7 @@ Trabajo con **IA integrada en el día a día del desarrollo y la operación**: a
 - **Integraciones e IoT** — APIs REST, sincronización de dispositivos con Odoo, automatización de flujos y despliegues en Linux.
 - **Gestión de proyectos** — planificación, coordinación con áreas usuarias, capacitación y soporte post-implementación por niveles.
 
-## Logística y compras mineras
+## Logística y supply chain minero
 
 **Supply Chain Systems Analyst** · Grupo Silver X (operación minera)  
 *Analista de Procesos Logísticos y Automatización*
@@ -103,7 +111,6 @@ Más de 3 años conectando la operación logística con los sistemas: gestiono c
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
   <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" alt="Azure" />
   <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/CircleCI-343434?style=flat-square&logo=circleci&logoColor=white" alt="CircleCI" />
   <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" />
   <img src="https://img.shields.io/badge/Pi--hole-96060C?style=flat-square&logo=pihole&logoColor=white" alt="Pi-hole" />
 </p>
@@ -123,9 +130,6 @@ Más de 3 años conectando la operación logística con los sistemas: gestiono c
   <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
   <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white" alt="Obsidian" />
   <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion" />
-  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square" alt="Illustrator" />
-  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square" alt="Photoshop" />
 </p>
 
 ## Actividad
