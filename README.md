@@ -87,6 +87,14 @@ A professional with **two complementary specialties**: ERP development and imple
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SCSS" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/OWL%20(Odoo%20Web%20Library)-714B67?style=flat-square&logo=odoo&logoColor=white" alt="OWL" />
+  <img src="https://img.shields.io/badge/QWeb%20Templates-714B67?style=flat-square&logo=odoo&logoColor=white" alt="QWeb Templates" />
+  <img src="https://img.shields.io/badge/Odoo%20Website%20Builder-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo Website Builder" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery" />
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" alt="JSON" />
+  <img src="https://img.shields.io/badge/Responsive%20Design-555555?style=flat-square" alt="Responsive Design" />
 </p>
 
 **🗄️ Databases**  
