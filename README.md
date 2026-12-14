@@ -20,7 +20,7 @@ Trabajo con **IA integrada en el día a día del desarrollo y la operación**: a
 
 ## Especialidades
 
-- **Desarrollo Odoo** — ORM, módulos a medida, vistas, reportes QWeb, automatizaciones y migraciones entre versiones (Odoo 18 / 19, Odoo.sh Enterprise).
+- **Desarrollo Odoo** — ORM, módulos a medida, vistas, reportes QWeb, automatizaciones y migraciones entre versiones. Experiencia continua desde Odoo 14 hasta Odoo 19, en Community, Enterprise y Odoo.sh.
 - **Implementación ERP minera** — compras y aprobaciones, inventario con valorización AVCO perpetua, plan contable PCGE, centros de costo (CECO) y planes analíticos.
 - **IA aplicada** — servidores MCP sobre Odoo, agentes autónomos con supervisión humana, LLMs locales (Ollama) y desarrollo asistido con Claude Code.
 - **Integraciones e IoT** — APIs REST, sincronización de dispositivos con Odoo, automatización de flujos y despliegues en Linux.
