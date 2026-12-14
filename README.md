@@ -1,32 +1,64 @@
-<h1 align="center">Hi 👋, I'm Robinson Gutierrez</h1>
-<h3 align="center">A passionate frontend developer from Perú</h3>
+<h1 align="center">Hola 👋, soy Robinson Gutierrez</h1>
+<h3 align="center">Desarrollador Odoo · Logística minera · IA aplicada — desde Lima, Perú 🇵🇪</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=funkyboy2k&label=Profile%20views&color=0e75b6&style=flat" alt="funkyboy2k" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=funkyboy2k" alt="funkyboy2k" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/bio_robin" target="blank"><img src="https://img.shields.io/twitter/follow/bio_robin?logo=twitter&style=for-the-badge" alt="bio_robin" /></a> </p>
-
-- 🔭 I’m currently working on **ERP Silver X Group - SUNARP - SERCLOUDS - CRC MINING**
-
-- 🌱 I’m currently learning **Odoo ORM - Python - Docker**
-
-- 📝 I regularly write articles on [https://company.serclouds.com/](https://company.serclouds.com/)
-
-- 📫 How to reach me **robinson.gs@outlook.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/bio_robin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="bio_robin" height="30" width="40" /></a>
-<a href="https://fb.com/robinson gese" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="robinson gese" height="30" width="40" /></a>
-<a href="https://instagram.com/robinson.core" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="robinson.core" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=funkyboy2k&label=Visitas&color=0e75b6&style=flat" alt="visitas" />
+  <a href="https://company.serclouds.com/"><img src="https://img.shields.io/badge/SERCLOUDS-Odoo%20Silver%20Partner-714B67?style=flat&logo=odoo&logoColor=white" alt="SERCLOUDS" /></a>
+  <a href="mailto:robinson.gs@outlook.com"><img src="https://img.shields.io/badge/Email-robinson.gs%40outlook.com-0078D4?style=flat&logo=microsoftoutlook&logoColor=white" alt="email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=funkyboy2k&show_icons=true&locale=en&layout=compact" alt="funkyboy2k" /></p>
+### 🧭 Sobre mí
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=funkyboy2k&show_icons=true&locale=en" alt="funkyboy2k" /></p>
+- 🏢 Fundador de **[SERCLOUDS](https://company.serclouds.com/)**, Odoo Silver Partner: implementaciones para minería, ventas/facturación y contabilidad.
+- ⛏️ Trabajo en logística y compras del sector minero, y llevo ese conocimiento a los módulos que desarrollo.
+- 🤖 Uso IA aplicada a la operación: servidores **MCP**, **Claude Code** y agentes locales.
+- 🔬 Fundando **CALIPROTEST**, laboratorio de calibración de equipos de ingeniería civil (fuerza, temperatura y masa).
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=funkyboy2k&" alt="funkyboy2k" /></p>
+### 🚀 Proyectos actuales
+
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| **SilverX ERP** | Suite de más de 105 módulos Odoo a medida para minería y logística en Perú (compras, inventario AVCO, centros de costo, contabilidad PCGE) | Odoo 18/19 · Python · PostgreSQL · Odoo.sh |
+| **CRC Mining** | Asesoría de implementación logística en Odoo 19 para Compañía Minera CRC: jerarquía CECO y valorización de inventario | Odoo 19 · Python |
+| **Odoo MCP Server** | Acceso conversacional a Odoo para cada área de la empresa (logística, contabilidad, operaciones) con login OAuth y auditoría | MCP · Python · OAuth |
+| **Hermes Agent** | Agente en Raspberry Pi que clasifica tickets de soporte SilverX por niveles y deriva el desarrollo a Claude Code, siempre con aprobación humana antes de producción | Raspberry Pi · Ollama · Claude Code |
+| **iot-silverx** | Sensores Arduino y Raspberry Pi que envían lecturas a Odoo (módulo `silverx_iot`), con API Flask, dashboard en tiempo real y acceso remoto por Tailscale | Arduino · Flask · PostgreSQL · Odoo |
+
+### 🌱 Aprendiendo ahora
+
+Agentes de IA locales (Ollama/Gemma) · Visión artificial con OpenCV/YOLO · Odoo 19 · Docker
+
+### 🛠️ Tecnologías
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+</p>
+
+### 📊 Estadísticas
+
+<p align="center">
+  <img src="https://github.com/FunkyBoy2k/FunkyBoy2k/blob/main/github-metrics.svg" alt="Métricas de GitHub" />
+</p>
+
+### 🤝 Contacto
+
+<p align="left">
+  <a href="https://x.com/bio_robin"><img src="https://img.shields.io/badge/X-@bio__robin-000000?style=flat&logo=x&logoColor=white" /></a>
+  <a href="https://instagram.com/robinson.core"><img src="https://img.shields.io/badge/Instagram-robinson.core-E4405F?style=flat&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:robinson.gs@outlook.com"><img src="https://img.shields.io/badge/Email-robinson.gs%40outlook.com-0078D4?style=flat&logo=microsoftoutlook&logoColor=white" /></a>
+</p>
