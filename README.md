@@ -1,7 +1,7 @@
 <h1 align="center">Robinson Gutierrez</h1>
 <h3 align="center">Senior Odoo Developer · Techno-Functional Consultant · Jefe de Proyectos ERP — SERCLOUDS</h3>
 <h3 align="center">Supply Chain Systems Analyst — Grupo Silver X</h3>
-<p align="center"><b>+5 años con Odoo (v14 → v19)</b> · <b>+3 años en logística y compras mineras</b> · IA aplicada · Lima, Perú</p>
+<p align="center"><b>+5 años con Odoo (v14 → v19)</b> · <b>+4 años en supply chain minero</b> · IA aplicada · Lima, Perú</p>
 
 <p align="center">
   <a href="https://company.serclouds.com/"><img src="https://img.shields.io/badge/SERCLOUDS-Odoo%20Silver%20Partner-714B67?style=flat-square&logo=odoo&logoColor=white" alt="SERCLOUDS" /></a>
@@ -12,10 +12,10 @@
 
 ## Perfil
 
-Profesional con **dos especialidades que se complementan**: desarrollo e implementación de ERP, y logística y compras en el sector minero. No diseño el sistema desde afuera: también opero el proceso que el sistema tiene que resolver.
+Profesional con **dos especialidades que se complementan**: desarrollo e implementación de ERP, y supply chain en el sector minero. No diseño el sistema desde afuera: también opero el proceso que el sistema tiene que resolver.
 
 - **Desarrollo y ERP:** desarrollador senior y jefe de proyectos en SERCLOUDS, Odoo Silver Partner. Lidero implementaciones de principio a fin: levantamiento de procesos, arquitectura de módulos, desarrollo, migración y puesta en producción.
-- **Logística y supply chain:** responsable de compras, transporte y almacén en operación minera, y a la vez de las herramientas que usa el área.
+- **Logística y supply chain:** gestión de abastecimiento, transporte y almacén en operación minera, y a la vez de las herramientas que usa el área.
 - **IA aplicada:** agentes, servidores MCP y modelos locales integrados en el trabajo diario y en producción.
 
 ### En cifras
@@ -23,12 +23,12 @@ Profesional con **dos especialidades que se complementan**: desarrollo e impleme
 - **105+ módulos** Odoo propios en producción (suite SilverX).
 - **+5 años** desarrollando sobre Odoo, desde la v14 hasta la v19.
 - **Soporte en 4 niveles** con triaje automático por IA y aprobación humana antes de producción.
-- **Flujo de compras de 5 fases y 13 pasos** modelado y automatizado en Odoo.
+- **Ciclo de abastecimiento de 5 fases y 13 pasos** modelado y automatizado en Odoo.
 
 ## Desarrollo y ERP
 
 - **Desarrollo Odoo** — ORM, módulos a medida, vistas, reportes QWeb, automatizaciones y migraciones entre versiones. Experiencia continua desde Odoo 14 hasta Odoo 19, en Community, Enterprise y Odoo.sh.
-- **Implementación ERP minera** — compras y aprobaciones, inventario con valorización AVCO perpetua, plan contable PCGE, centros de costo (CECO) y planes analíticos.
+- **Implementación ERP minera** — abastecimiento y flujos de aprobación, inventario con valorización AVCO perpetua, plan contable PCGE, centros de costo (CECO) y planes analíticos.
 - **IA aplicada** — servidores MCP sobre Odoo, agentes autónomos con supervisión humana, LLMs locales (Ollama) y desarrollo asistido con Claude Code.
 - **Integraciones e IoT** — APIs REST, sincronización de dispositivos con Odoo, automatización de flujos y despliegues en Linux.
 - **Gestión de proyectos** — planificación, coordinación con áreas usuarias, capacitación y soporte post-implementación por niveles.
@@ -38,7 +38,7 @@ Profesional con **dos especialidades que se complementan**: desarrollo e impleme
 **Supply Chain Systems Analyst** · Grupo Silver X (operación minera)  
 *Analista de Procesos Logísticos y Automatización*
 
-Más de 3 años conectando la operación logística con los sistemas: gestiono compras, transporte y almacén, y a la vez desarrollo las herramientas del área: módulo de compras en Odoo, reportes y automatizaciones en Python e indicadores del flujo logístico.
+Más de 4 años conectando la operación logística con los sistemas: gestiono abastecimiento, transporte y almacén, y a la vez desarrollo las herramientas del área: módulo de abastecimiento en Odoo, reportes y automatizaciones en Python e indicadores del flujo logístico.
 
 - **Abastecimiento** — gestión de requerimientos, cotizaciones, cuadros comparativos, evaluación de proveedores y emisión de órdenes de compra.
 - **Flujo de compra completo** — desde la requisición y aprobación hasta la consolidación de facturas, cuadro de pagos y coordinación con Finanzas y Tesorería.
@@ -51,7 +51,7 @@ Más de 3 años conectando la operación logística con los sistemas: gestiono c
 
 | Proyecto | Descripción | Tecnología |
 |---|---|---|
-| **SilverX ERP** | Suite propia de más de 105 módulos Odoo para minería y logística en Perú: flujo de compras en 5 fases, inventario AVCO, plan contable PCGE, jerarquía de centros de costo. En producción sobre Odoo.sh Enterprise. | Odoo 18/19 · Python · PostgreSQL · Odoo.sh |
+| **SilverX ERP** | Suite propia de más de 105 módulos Odoo para minería y logística en Perú: ciclo de abastecimiento en 5 fases, inventario AVCO, plan contable PCGE, jerarquía de centros de costo. En producción sobre Odoo.sh Enterprise. | Odoo 18/19 · Python · PostgreSQL · Odoo.sh |
 | **Compañía Minera CRC** | Asesoría de implementación logística en Odoo 19: estructura de costos analítica, valorización de inventario y desarrollo de módulos propios. | Odoo 19 · Python |
 | **Odoo MCP Server** | Acceso conversacional a Odoo para cada área de la empresa (logística, contabilidad, operaciones, RR. HH.) con autenticación OAuth por usuario y trazabilidad completa. | MCP · Python · OAuth |
 | **Hermes Agent** | Agente de soporte que clasifica tickets SilverX en cuatro niveles, analiza la incidencia y deriva el desarrollo a Claude Code, con aprobación humana obligatoria antes de staging y producción. | LLM local · Ollama · Claude Code · Raspberry Pi |
