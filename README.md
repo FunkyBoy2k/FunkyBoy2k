@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://company.serclouds.com/"><img src="https://img.shields.io/badge/SERCLOUDS-Odoo%20Silver%20Partner-714B67?style=flat-square&logo=odoo&logoColor=white" alt="SERCLOUDS" /></a>
   <a href="mailto:robinson.gs@outlook.com"><img src="https://img.shields.io/badge/robinson.gs%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/bio_robin"><img src="https://img.shields.io/badge/@bio__robin-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
 ---
