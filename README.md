@@ -51,9 +51,10 @@ A professional with **two complementary specialties**: ERP development and imple
 
 - 🧠 **AI coding agents** — Claude Code and OpenAI Codex as daily development partners: module development, refactoring, version migrations and code review, connected directly to Odoo.sh.
 - 🔗 **Model Context Protocol (MCP)** — MCP servers that expose Odoo to Claude, ChatGPT and Cursor, with per-user OAuth and department-level permissions.
-- 🖥️ **Local LLMs** — self-hosted models (Gemma via Ollama, Open WebUI) running on my own hardware for private, offline analysis.
-- 🕹️ **Autonomous agents** — Hermes: multi-tier ticket triage, agent-to-agent handoff to Claude Code, approval loop over WhatsApp and an Obsidian knowledge base as long-term context.
-- 👁️ **Computer vision** — OpenCV and YOLO on live RTSP camera streams, with detections triggering IoT automations.
+- 🖥️ **Local LLMs** — self-hosted open-weight models (Gemma, Qwen) via Ollama and Open WebUI, benchmarked on my own GPU and woken on demand with Wake-on-LAN for private, offline inference.
+- 🕹️ **Autonomous agents** — Hermes: multi-tier ticket triage, agent-to-agent handoff to Claude Code, approval loop over WhatsApp, an Obsidian vault as long-term memory and a configurable personality (`SOUL.md`, TARS-style humor and honesty levels).
+- 👁️ **Computer vision** — OpenCV, YOLO and Frigate on live RTSP camera streams for person and face detection that triggers home automations.
+- 🏠 **AI-driven home automation** — Home Assistant exposed to AI through MCP, MQTT as the single event bus and a local voice pipeline (Whisper + Piper).
 - ⚡ **AI workflow automation** — n8n and Azure Logic Apps pipelines that connect LLMs to business systems.
 
 ## 🚀 Featured projects
@@ -63,7 +64,8 @@ A professional with **two complementary specialties**: ERP development and imple
 | ⛏️ **SilverX ERP** | Proprietary suite of 105+ Odoo modules for mining and logistics in Peru: 5-phase procurement cycle, AVCO inventory, PCGE accounting, cost center hierarchy. Running in production on Odoo.sh Enterprise. | Odoo 18/19 · Python · PostgreSQL · Odoo.sh |
 | 🏔️ **Compañía Minera CRC** | Logistics implementation consulting on Odoo 19: analytic cost structure, inventory valuation and custom module development. | Odoo 19 · Python |
 | 💬 **Odoo MCP Server** | Conversational access to Odoo for every department (logistics, accounting, operations, HR) with per-user OAuth authentication and full audit trail. | MCP · Python · OAuth |
-| 🤖 **Hermes Agent** | Support agent that triages SilverX tickets into four tiers, analyzes each issue and hands development off to Claude Code, with mandatory human approval before staging and production. | Local LLM · Ollama · Claude Code · Raspberry Pi |
+| 🤖 **Hermes Agent** | Support agent that triages SilverX tickets into four tiers, analyzes each issue and hands development off to Claude Code, with mandatory human approval before staging and production. Runs on a Raspberry Pi with a local model on demand and an Obsidian vault as memory. | Local LLM · Ollama · Claude Code · Raspberry Pi |
+| 🏛️ **[Olimpo](https://github.com/FunkyBoy2k/olimpo)** | Personal Jarvis/TARS-style operations base: Hermes coordinates work (tickets, code, deployments) and home (voice, camera, lights, consoles) through specialized components, with critical actions approved over WhatsApp. Open source, in active development. | Home Assistant · MQTT · MCP · Gemma · Frigate · Whisper |
 | 📡 **SilverX IoT** | Sensor integration with Odoo through the `silverx_iot` module: real-time data capture, Flask API, 24/7 services and secure remote access. | Arduino · Flask · PostgreSQL · Odoo |
 
 ## 🧰 Tech stack
@@ -117,6 +119,9 @@ A professional with **two complementary specialties**: ERP development and imple
   <img src="https://img.shields.io/badge/Open%20WebUI-000000?style=flat-square" alt="Open WebUI" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
   <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Qwen-615CED?style=flat-square" alt="Qwen" />
+  <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper" />
+  <img src="https://img.shields.io/badge/Frigate-1E88E5?style=flat-square" alt="Frigate" />
   <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Azure%20Logic%20Apps-0078D4?style=flat-square" alt="Azure Logic Apps" />
@@ -140,6 +145,9 @@ A professional with **two complementary specialties**: ERP development and imple
 <p align="left">
   <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
   <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white" alt="Home Assistant" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT" />
+  <img src="https://img.shields.io/badge/ESPHome-000000?style=flat-square&logo=esphome&logoColor=white" alt="ESPHome" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
 </p>
 
